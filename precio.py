@@ -1,2 +1,2 @@
 def calcular_precio(edad):
-    return 550 if edad < 25 else 380
+    return 600 if edad < 25 else 380
