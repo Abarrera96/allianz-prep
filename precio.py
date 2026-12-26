@@ -1,2 +1,2 @@
 def calcular_precio(edad):
-    return 330
+    return 350
