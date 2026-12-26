@@ -1,1 +1,1 @@
-Proyecto de práctica: pricing de seguros de coche
+Proyecto de práctica: pricing de seguros con XGBoost
