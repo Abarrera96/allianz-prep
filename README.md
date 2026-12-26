@@ -1,1 +1,1 @@
-# allianz-prep
+Proyecto de práctica: pricing de seguros de coche
