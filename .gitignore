@@ -228,3 +228,8 @@ data/
 *.xlsx
 *.xls
 *.parquet
+
+data/
+.env
+mlruns/
+*.pkl
