@@ -1,0 +1,6 @@
+data_path: data/policies.csv
+model_path: models/model.pkl
+target: claim
+test_size: 0.2
+random_state: 42
+predictions_path: data/predictions.csv

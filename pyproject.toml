@@ -14,7 +14,8 @@ dependencies = [
 ]
 
 [project.scripts]
-prep = "prep:main"
+train = "prep.train:main"
+predict = "prep.predict:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
